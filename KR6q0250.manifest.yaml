@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6q0250/v1
+canonical_location: https://kanripo.org/bkk/KR6q0250/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 焭絕老人天奇直註雪竇顯和尚頌古
+  identifiers:
+    alt_id:
+    - X67n1302
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X67/X67n1302.xml
+    old_id: X67n1302
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0250_000.yaml, hash: 'sha256:675b64d9ebb660a7548415cba35066fa4cef5e7a06eb30b7598f1e4063ba4708'}
+  - {seq: 1, filename: KR6q0250_001.yaml, hash: 'sha256:3599981b2fa5112ba83253d773d3a964ae765a29eeeea9e84d9af15f74b8f5f1'}
+  - {seq: 2, filename: KR6q0250_002.yaml, hash: 'sha256:eb046cb1111be1fb1cad09fd03ce62cfbe5c9c7058222bd6f6823d8df21fd516'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0250_000.markers.yaml, hash: 'sha256:fc98bd434f02644af5d921d2d5d5b2ccc8de9588187febb7ce79c41443557f3f'}
+  - {seq: 1, role: markers, filename: assets/KR6q0250_001.markers.yaml, hash: 'sha256:dbfa928b4a3902f9d172e862f8a8e2ed68cf1aaa5e698c280c4094550faed68e'}
+  - {seq: 2, role: markers, filename: assets/KR6q0250_002.markers.yaml, hash: 'sha256:6a50f77e3dd77ace63dc36a8b46cf106194449933da47eff334334cd6dc3e2cf'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0250_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1302-A 焭絕老人頌古直注序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0250_X_000-mulu-2
+    span:
+    - front
+    - 770
+    - 770
+  label: No. 1302-B 焭絕直註四家頌古敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0250_X_000-mulu-3
+    span:
+    - front
+    - 1321
+    - 1321
+  label: 雪竇頌古直註
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0250_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8719
+  label: '焭絕老人天奇直註雪竇顯和尚頌
+
+    古上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0250_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 9025
+  label: 焭絕老人天奇直註雪竇顯和尚頌古下
+  type: juan
+  level: 1
+hash: sha256:9bc6dc83016f9627d3b9dd4ab60b27565ff08a0d79fe18af0f219e3cba8b0842
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
