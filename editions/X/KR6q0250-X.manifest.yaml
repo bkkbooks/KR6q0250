@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0250_000-X.yaml, hash: 'sha256:6dac14665faeb1a1bab6a5f5f526abf09887f3a5c95996d1092b7217f2ce14ee'}
+  - {seq: 0, filename: KR6q0250_000-X.yaml, hash: 'sha256:4549b3e2be7b6484b8b3fc33c0b92ad385ad7c9516341fe35d062023650df8af'}
   - {seq: 1, filename: KR6q0250_001-X.yaml, hash: 'sha256:a567a8b708bcbb522e499c365274b973199f3208b9299fc08476497ca79bedc1'}
   - {seq: 2, filename: KR6q0250_002-X.yaml, hash: 'sha256:9f27c117c20e25a3121a9aeaa50ea94f331624ab26ccbd846d7744a49b45632b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0250_000-X.markers.yaml, hash: 'sha256:cf6c443e821376d656f56cf4aa8076e255f37f151344cd9ec85033ee27b59f27'}
+  - {seq: 0, role: markers, filename: assets/KR6q0250_000-X.markers.yaml, hash: 'sha256:ae5d82b637e1270e8338e3576b5f7db7d0fb4623016440efc6e0967ddd1c011a'}
   - {seq: 1, role: markers, filename: assets/KR6q0250_001-X.markers.yaml, hash: 'sha256:4857ff39573b8573824668bdb3d099e3bed7900b1598ccb233c2d2d506366f7e'}
   - {seq: 2, role: markers, filename: assets/KR6q0250_002-X.markers.yaml, hash: 'sha256:81d1cd3eb1fb187f798400b6168475eec168bf1070f3a465d8d4f26e40580f0c'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1302-A 焭絕老人頌古直注序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-2
     span:
-    - front
+    - body
     - 770
     - 770
   label: No. 1302-B 焭絕直註四家頌古敘
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-3
     span:
-    - front
+    - body
     - 1321
     - 1321
   label: 雪竇頌古直註
@@ -79,4 +79,4 @@ table_of_contents:
   label: 焭絕老人天奇直註雪竇顯和尚頌古下
   type: juan
   level: 1
-hash: sha256:a4cad89a800f3f40b07f17cf6968c2b3aeadd82f28958a261567d18692307bf0
+hash: sha256:31d632dc597bb18dcadc27d3a14a1a2d8265de1dc5afc412973158d04b84850e

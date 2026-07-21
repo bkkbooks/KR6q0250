@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0250_000.yaml, hash: 'sha256:51719ab48a7987d8a93ad22690084644659e25ec18fb61c5667f8581f7acfb88'}
+  - {seq: 0, filename: KR6q0250_000.yaml, hash: 'sha256:64802cd12a05cd23e9bff48d1fa46f0e93bef8d0477abafa3f1241b1a392a91d'}
   - {seq: 1, filename: KR6q0250_001.yaml, hash: 'sha256:ea604daa69ff01d51c8312d9d026c57ef9a780f6102d0d2c870e619d37de5e28'}
   - {seq: 2, filename: KR6q0250_002.yaml, hash: 'sha256:6060588b36e24b91055aefcd556d06127ffc64f106496577c3ba7417fc5dad51'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0250_000.markers.yaml, hash: 'sha256:6ad39e72bdc687ad0549723f1ab30a23fcc10af782e9883fc3ed89b79b584710'}
+  - {seq: 0, role: markers, filename: assets/KR6q0250_000.markers.yaml, hash: 'sha256:9ef8061003372866185966ea731c6cf158e3d0c16ac3c01e84aff0baac46cd93'}
   - {seq: 1, role: markers, filename: assets/KR6q0250_001.markers.yaml, hash: 'sha256:36fa72969e21f32541d7dbd9c0f7d892e7cf46447d606cdbe322b8ad0736e9b0'}
   - {seq: 2, role: markers, filename: assets/KR6q0250_002.markers.yaml, hash: 'sha256:aafed9d76ce9ee748d5cac07a07e625ce0883850a720308fa1b91264e79d970b'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1302-A 焭絕老人頌古直注序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-2
     span:
-    - front
+    - body
     - 770
     - 770
   label: No. 1302-B 焭絕直註四家頌古敘
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0250_X_000-mulu-3
     span:
-    - front
+    - body
     - 1321
     - 1321
   label: 雪竇頌古直註
@@ -81,7 +81,7 @@ table_of_contents:
   label: 焭絕老人天奇直註雪竇顯和尚頌古下
   type: juan
   level: 1
-hash: sha256:ef0d0b179501fd06094a79e36117c51f158ede09619e4ae1a2304236dd92a726
+hash: sha256:e6cb129241aa708771026b446d123f9c38e7982a8ce6e0ad1d176de2721e61a8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
